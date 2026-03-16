@@ -1,0 +1,103 @@
+<div class="supplier-details-container">
+  <h1>Supplier Details</h1>
+
+  @if (supplier) {
+    <div class="form-container">
+      <!-- ID Field (Readonly) -->
+      <div class="form-group">
+        <label for="id">ID:</label>
+        <input 
+          type="text" 
+          id="id" 
+          name="id" 
+          [(ngModel)]="supplier.id" 
+          readonly
+          class="readonly-input"
+        >
+      </div>
+
+      <!-- Supplier Name -->
+      <div class="form-group">
+        <label for="supplierName">Supplier Name:</label>
+        <input 
+          type="text" 
+          id="supplierName" 
+          name="supplierName" 
+          [(ngModel)]="supplier.supplierName"
+          class="form-input"
+        >
+      </div>
+
+      <!-- Location -->
+      <div class="form-group">
+        <label for="location">Location:</label>
+        <input 
+          type="text" 
+          id="location" 
+          name="location" 
+          [(ngModel)]="supplier.location"
+          class="form-input"
+        >
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          [(ngModel)]="supplier.email"
+          class="form-input"
+        >
+      </div>
+
+      <!-- Contact Person -->
+      <div class="form-group">
+        <label for="contactPerson">Contact Person:</label>
+        <input 
+          type="text" 
+          id="contactPerson" 
+          name="contactPerson" 
+          [(ngModel)]="supplier.contactPerson"
+          class="form-input"
+        >
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="phone">Phone:</label>
+        <input 
+          type="tel" 
+          id="phone" 
+          name="phone" 
+          [(ngModel)]="supplier.phone"
+          class="form-input"
+        >
+      </div>
+
+      <!-- Products Supplied (Array) -->
+      <div class="form-group">
+        <label for="productsSupplied">Products Supplied:</label>
+        <textarea 
+          id="productsSupplied" 
+          name="productsSupplied" 
+          [(ngModel)]="supplier.productsSupplied"
+          class="form-textarea"
+          rows="3"
+        ></textarea>
+        <small class="hint">Enter products separated by commas</small>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="button-group">
+        <button class="save-btn" (click)="saveChanges()">Save Changes</button>
+        <button class="back-btn" (click)="goBack()">Back to List</button>
+      </div>
+    </div>
+  } @else {
+    <div class="loading">
+      <p>Loading supplier details...</p>
+    </div>
+  }
+</div>

@@ -1,0 +1,33 @@
+<div class="suppliers-list-container">
+  <h1>Suppliers Management</h1>
+
+  <table class="suppliers-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Supplier Name</th>
+        <th>Contact Person</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let supplier of suppliers">
+        <td>{{ supplier.id }}</td>
+        <td>{{ supplier.supplierName }}</td>
+        <td>{{ supplier.contactPerson }}</td>
+        <td>
+          <button 
+            class="view-btn" 
+            (click)="viewSupplierDetails(supplier.id)">
+            View
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Optional: Show message when no suppliers exist -->
+  <div *ngIf="suppliers.length === 0" class="no-suppliers">
+    No suppliers found.
+  </div>
+</div>

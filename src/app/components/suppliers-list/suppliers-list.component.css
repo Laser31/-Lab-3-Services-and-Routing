@@ -1,0 +1,83 @@
+.suppliers-list-container {
+  padding: 2rem;
+  background-color: #060606;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #fff;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #282828;
+  padding-bottom: 0.5rem;
+}
+
+.suppliers-table {
+  width: 100%;
+  background-color: #222;
+  border: 1px solid #282828;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  color: #adafae;
+}
+
+.suppliers-table th {
+  background-color: #282828;
+  color: #fff;
+  font-weight: 500;
+  padding: 1rem;
+  border-bottom: 1px solid #282828;
+}
+
+.suppliers-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #282828;
+}
+
+.suppliers-table tbody tr:hover {
+  background-color: #2a9fd6;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.suppliers-table tbody tr:hover td {
+  color: #fff;
+}
+
+.view-btn {
+  background-color: #2a9fd6;
+  color: #fff;
+  border: none;
+  padding: 0.375rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.view-btn:hover {
+  background-color: #000000;
+}
+
+.no-suppliers {
+  text-align: center;
+  padding: 3rem;
+  background-color: #222;
+  border: 1px solid #282828;
+  border-radius: 0.375rem;
+  color: #adafae;
+  font-style: italic;
+}
+
+
+@media (max-width: 768px) {
+  .suppliers-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .suppliers-list-container {
+    padding: 1rem;
+  }
+}
